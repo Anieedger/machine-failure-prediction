@@ -1,5 +1,4 @@
 # machine-failure-prediction
-# Machine Failure Prediction
 
 Predicting machine failures from sensor readings using a Random Forest model.
 
